@@ -14,18 +14,15 @@ ATMOSFAR		2026-10-29
 Duel Corp.		2026-01-21
 VEIN		2025-10-24
 AutoForge		2024-03-27
-Digimon Story Time Stranger		2025-10-02
 Hay! One Billion!		2026-10-16
 9 Days		2024-03-08
 UNDEFEATED: Genesis		2027-12-31
 Ardem		2027-12-31
 Fatekeeper		2026-06-02
-Echoes of Aincrad		2026-07-09
 Everwind		2026-03-17
 Permafrost		2026-10-09
 Railborn		2027-12-31
 Astrometica		2024-12-10
-Solo Leveling: ARISE OVERDRIVE		2025-11-24
 Heavenly Bodies - Cleanup DLC		2023-07-26
 Phantom Line		2027-12-31
 SLEEP AWAKE		2025-12-02
@@ -33,10 +30,8 @@ Icaria		2026-06-16
 DON'T SCREAM TOGETHER		2025-12-03
 ASTROBOTANICA		2026-02-16
 Fable		2027-02-23
-Lay of the Land		2026-04-08
 Stormforge		2026-11-10
 Outward 2		2027-02-08
-Windrose		2026-04-14
 PIONER		2025-12-16
 Witchfire		2024-09-23
 On The Train		2026-11-12
@@ -51,7 +46,6 @@ Westlanders		2027-12-31
 How to Fish		2026-08-20
 Online: 404		2026-10-21
 Coin Maker Simulator		2027-03-31
-Data Center		2026-03-31
 Pratfall		2026-04-20
 Sol One		2026-11-16
 Monster Hatcher		2026-10-27
