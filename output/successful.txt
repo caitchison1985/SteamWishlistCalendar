@@ -26,6 +26,7 @@ Astrometica		2024-12-10
 Heavenly Bodies - Cleanup DLC		2023-07-26
 Phantom Line		2027-12-31
 SLEEP AWAKE		2025-12-02
+Farmbotic		2027-06-02
 Icaria		2026-06-16
 DON'T SCREAM TOGETHER		2025-12-03
 ASTROBOTANICA		2026-02-16
@@ -37,6 +38,7 @@ Witchfire		2024-09-23
 On The Train		2026-11-12
 SpaceCraft		2026-06-11
 JOIN US		2027-03-31
+ORMOD: Directive		2027-12-31
 Samson		2026-04-08
 Farever		2026-05-06
 Funnel Runners		2026-07-16
@@ -54,6 +56,7 @@ THE DEAD WE KNEW: Open World Survival		2026-10-22
 Fart Together		2026-12-07
 Find The Needle		2026-11-06
 A Place for Every Potion		2026-10-28
+The Last Kilowatt		2027-02-12
 Lost Bitcoin		2026-12-04
 DataCenter Tycoon		2026-12-10
 Untangle The Internet		2027-01-15
