@@ -36,6 +36,7 @@ Outward 2		2027-02-08
 PIONER		2025-12-16
 Witchfire		2024-09-23
 On The Train		2026-11-12
+EXODUS		2027-04-07
 SpaceCraft		2026-06-11
 JOIN US		2027-03-31
 ORMOD: Directive		2027-12-31
@@ -53,6 +54,7 @@ Sol One		2026-11-16
 Monster Hatcher		2026-10-27
 Ticker Panic: Stock Market Simulator		2027-03-30
 THE DEAD WE KNEW: Open World Survival		2026-10-22
+Carpet Daddy		2026-12-11
 Fart Together		2026-12-07
 Find The Needle		2026-11-06
 A Place for Every Potion		2026-10-28
