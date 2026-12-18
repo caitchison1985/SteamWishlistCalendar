@@ -41,6 +41,7 @@ SpaceCraft		2026-06-11
 JOIN US		2027-03-31
 ORMOD: Directive		2027-12-31
 Samson		2026-04-08
+Wyldheart		2027-12-31
 Farever		2026-05-06
 Funnel Runners		2026-07-16
 The Expanse: Osiris Reborn		2027-06-30
@@ -63,3 +64,4 @@ Lost Bitcoin		2026-12-04
 DataCenter Tycoon		2026-12-10
 Untangle The Internet		2027-01-13
 One Billion Burgers Please		2027-03-31
+Tontics: Gallery Heist		2026-12-16
